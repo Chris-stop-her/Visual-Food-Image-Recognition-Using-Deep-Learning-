@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Model checkpoints (VERY IMPORTANT)
+pth3/
+*.pth
+
+# Logs
+*.log
+Log.txt
+
+# Environment
+.env
+
